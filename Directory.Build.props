@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <WhaleTestRoot Condition="'$(WhaleTestRoot)' == ''">$(LOCALAPPDATA)/VintageStoryTests/Vintage Story Whale Hunting/stable/1.22.7</WhaleTestRoot>
+    <VINTAGE_STORY>$(WhaleTestRoot)/Game</VINTAGE_STORY>
+  </PropertyGroup>
+  <Target Name="CheckGame" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(VINTAGE_STORY)/VintagestoryAPI.dll')" Text="Set WhaleTestRoot to the 1.22.7 test folder containing Game and Data." />
+  </Target>
+</Project>

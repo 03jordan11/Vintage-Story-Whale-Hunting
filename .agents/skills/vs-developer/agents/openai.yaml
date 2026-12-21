@@ -1,0 +1,4 @@
+interface:
+  display_name: "VS Developer"
+  short_description: "Plan, code, debug and package Vintage Story mods"
+  default_prompt: "Use $vs-developer to discuss the approach for my next Vintage Story mod feature before coding."

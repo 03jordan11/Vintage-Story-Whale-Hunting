@@ -1,0 +1,4 @@
+interface:
+  display_name: "VS Artist"
+  short_description: "Build and review Vintage Story models in VSMC2"
+  default_prompt: "Use $vs-artist to research references and open a rough Vintage Story model for my review."

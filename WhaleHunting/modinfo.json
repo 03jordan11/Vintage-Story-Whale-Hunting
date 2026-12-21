@@ -1,0 +1,15 @@
+{
+  "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+  "type": "Code",
+  "modid": "whalehunting",
+  "name": "The Whaler's Trade",
+  "authors": [
+    "tralen"
+  ],
+  "description": "Sperm whales and boat-based whaling in Vintage Story.",
+  "version": "0.1.0",
+  "side": "Universal",
+  "dependencies": {
+    "game": "1.22.7"
+  }
+}

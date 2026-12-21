@@ -1,0 +1,24 @@
+{
+  "code": "spermwhale",
+  "class": "EntitySpermWhale",
+  "habitat": "Underwater",
+  "hitboxSize": { "x": 3, "y": 2 },
+  "eyeHeight": 1.5,
+  "client": {
+    "renderer": "Shape",
+    "shape": { "base": "whalehunting:entity/spermwhale" },
+    "size": 4,
+    "texture": { "base": "whalehunting:entity/spermwhale-rough" },
+    "behaviors": [
+      { "code": "controlledphysics", "stepHeight": 0 },
+      { "code": "interpolateposition" }
+    ],
+    "animations": [
+      { "code": "swim", "animation": "swim", "blendMode": "Average", "easeInSpeed": 5, "easeOutSpeed": 5 },
+      { "code": "idle", "animation": "idle", "blendMode": "Average", "easeInSpeed": 4, "easeOutSpeed": 4 },
+      { "code": "turnleft", "animation": "turnleft", "blendMode": "Average", "easeInSpeed": 5, "easeOutSpeed": 5 },
+      { "code": "turnright", "animation": "turnright", "blendMode": "Average", "easeInSpeed": 5, "easeOutSpeed": 5 }
+    ]
+  },
+  "server": { "behaviors": [{ "code": "controlledphysics", "stepHeight": 0 }] }
+}

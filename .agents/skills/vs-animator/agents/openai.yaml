@@ -1,0 +1,4 @@
+interface:
+  display_name: "VS Animator"
+  short_description: "Plan, animate and preview Vintage Story motion"
+  default_prompt: "Use $vs-animator to research motion and discuss a plan before creating keyframes."

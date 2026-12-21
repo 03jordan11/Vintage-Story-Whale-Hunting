@@ -1,0 +1,4 @@
+interface:
+  display_name: "VS Tester"
+  short_description: "Manage Vintage Story test worlds, versions, and mods"
+  default_prompt: "Use $vs-tester to prepare a Vintage Story test save for my current change."
